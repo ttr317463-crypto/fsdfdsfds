@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "steal_a_egg",
+  "version": "0.1.0",
+  "name": "Steal a Egg",
+  "description": "Steal the glowing egg and escape!",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.stealaegg.StealAEggMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.26.3",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
